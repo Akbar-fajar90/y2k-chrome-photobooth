@@ -1,58 +1,140 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<div align="center">
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+  <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&h=400&q=80" alt="Y2K Chrome Banner" width="100%" style="border-radius: 10px;" />
 
-## About Laravel
+  <br /><br />
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+  # Y2K Chrome Photobooth
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+  **Abadikan momen terbaikmu dengan sentuhan nostalgia awal tahun 2000-an, efek krom futuristik, dan filter retro langsung dari browser.**
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+  <p>
+    <a href="https://opensource.org/licenses/MIT">
+      <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" />
+    </a>
+    <a href="https://laravel.com">
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white" alt="Laravel" />
+    </a>
+    <a href="https://vitejs.dev">
+      <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" alt="Vite" />
+    </a>
+    <img src="https://img.shields.io/badge/Status-Active-success" alt="Status" />
+  </p>
 
-## Learning Laravel
+  <p>
+    <a href="#cara-instalasi--menjalankan-lokal">Instalasi</a> •
+    <a href="https://github.com">Laporkan Bug</a> •
+    <a href="https://github.com">Ajukan Fitur</a>
+  </p>
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+</div>
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+## Tentang Proyek
 
-## Agentic Development
+**Y2K Chrome Photobooth** adalah aplikasi web *photobooth* interaktif yang menghadirkan kembali estetika era awal 2000-an—lengkap dengan elemen *liquid chrome*, antarmuka retro-futuristik, dan nuansa kamera digital klasik. Aplikasi ini dibangun di atas kerangka kerja **Laravel** dan **Vite** untuk memastikan performa yang ringan dan responsif di browser.
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+> *"Bringing back the 2000s digital camera magic, one snapshot at a time."*
 
-```bash
-composer require laravel/boost --dev
+---
 
-php artisan boost:install
-```
+## Fitur Utama
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+* **Live Webcam Capture** — Mengambil foto secara langsung melalui kamera perangkat dengan hitung mundur (*timer*) ala *photobooth* klasik.
+* **Y2K & Chrome Aesthetics** — Antarmuka bergaya *cyber-Y2K* dengan aksen metalik, *glossy*, dan *retro-futuristic*.
+* **Photo Strip & Custom Frames** — Menyusun hasil jepretan menjadi *photo strip* dengan pilihan bingkai (*frame*) dan stiker khas tahun 2000-an.
+* **Retro Camera Filters** — Efek *grain*, simulasi *flash* kamera digital lawas, serta pengaturan warna *lo-fi*.
+* **Instant Download** — Mengunduh hasil foto beresolusi tinggi dalam sekali klik.
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Teknologi yang Digunakan
 
-## Code of Conduct
+| Kategori | Teknologi |
+| :--- | :--- |
+| **Backend** | Laravel (PHP) |
+| **Frontend & Bundler** | Vite, JavaScript, HTML5, CSS3 |
+| **Database** | MySQL / SQLite |
+| **Testing** | PHPUnit |
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+---
 
-## Security Vulnerabilities
+## Cara Instalasi & Menjalankan Lokal
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### Prasyarat
+Pastikan perangkat Anda telah terinstal:
+* PHP >= 8.1 & Composer
+* Node.js & NPM
+* Database (MySQL / PostgreSQL / SQLite)
 
-## License
+### Langkah Instalasi
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+1. **Clone repositori**
+   ```bash
+   git clone https://github.com
+   cd y2k-chrome-photobooth
+   ```
+
+2. **Instal dependensi PHP & JavaScript**
+   ```bash
+   composer install
+   npm install
+   ```
+
+3. **Konfigurasi file environment**
+   Salin file `.env.example` menjadi `.env`, lalu sesuaikan pengaturan database Anda:
+   ```bash
+   cp .env.example .env
+   php artisan key:generate
+   ```
+
+4. **Jalankan migrasi database**
+   ```bash
+   php artisan migrate
+   ```
+
+5. **Jalankan server pengembangan lokal**
+   Buka dua terminal terpisah untuk menjalankan backend Laravel dan aset frontend Vite:
+   ```bash
+   # Terminal 1: Jalankan server Laravel
+   php artisan serve
+   ```
+   ```bash
+   # Terminal 2: Jalankan Vite bundler
+   npm run dev
+   ```
+
+6. **Akses aplikasi**
+   Buka browser dan kunjungi `http://127.0.0.1:8000`. Pastikan Anda memberikan izin akses kamera (*Camera Permission*) saat diminta oleh browser.
+
+---
+
+## Cara Penggunaan
+
+1. **Izinkan Akses Kamera** — Klik *Allow* saat browser meminta izin menggunakan webcam.
+2. **Pilih Gaya & Filter** — Tentukan layout *photo strip* (misal: 3 atau 4 frame), efek filter Y2K, dan durasi *timer*.
+3. **Mulai Berpose** — Tekan tombol **Capture** dan bersiaplah sebelum hitungan mundur berakhir.
+4. **Kustomisasi & Unduh** — Tambahkan stiker atau teks retro setelah semua foto terambil, lalu klik **Download** untuk menyimpan hasilnya ke perangkat.
+
+---
+
+## Kontribusi
+
+Kontribusi sangat terbuka untuk pengembangan fitur baru maupun perbaikan *bug*!
+
+1. *Fork* repositori ini.
+2. Buat *branch* fitur baru (`git checkout -b fitur/NamaFitur`).
+3. *Commit* perubahan Anda (`git commit -m 'Menambahkan fitur X'`).
+4. *Push* ke *branch* tersebut (`git push origin fitur/NamaFitur`).
+5. Buat *Pull Request* baru.
+
+---
+
+## Lisensi
+
+Proyek ini didistribusikan di bawah lisensi **MIT**. Lihat file `LICENSE` atau kunjungi halaman [MIT License](https://opensource.org/licenses/MIT) untuk informasi lebih lanjut.
+
+   ```bash
+   git clone [https://github.com](https://github.com)
+   cd y2k-chrome-photobooth
