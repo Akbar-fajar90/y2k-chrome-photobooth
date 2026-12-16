@@ -72,7 +72,7 @@ Pastikan perangkat Anda telah terinstal:
 
 1. **Clone repositori**
    ```bash
-   git clone https://github.com
+      git clone https://github.com/Akbar-fajar90/y2k-chrome-photobooth.git
    cd y2k-chrome-photobooth
    ```
 
@@ -136,5 +136,5 @@ Kontribusi sangat terbuka untuk pengembangan fitur baru maupun perbaikan *bug*!
 Proyek ini didistribusikan di bawah lisensi **MIT**. Lihat file `LICENSE` atau kunjungi halaman [MIT License](https://opensource.org/licenses/MIT) untuk informasi lebih lanjut.
 
    ```bash
-   git clone [https://github.com](https://github.com)
+   git clone https://github.com/Akbar-fajar90/y2k-chrome-photobooth.git
    cd y2k-chrome-photobooth
