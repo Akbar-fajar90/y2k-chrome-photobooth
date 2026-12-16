@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://unsplash.com" alt="Y2K Chrome Banner" width="100%" style="border-radius: 10px;" />
+  <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&h=400&q=80" alt="Y2K Chrome Banner" width="100%" style="border-radius: 10px;" />
 
   <br /><br />
 
@@ -9,16 +9,16 @@
   **Abadikan momen terbaikmu dengan sentuhan nostalgia awal tahun 2000-an, efek krom futuristik, dan filter retro langsung dari browser.**
 
   <p>
-    <a href="https://opensource.org">
-      <img src="https://shields.io" alt="License: MIT" />
+    <a href="https://opensource.org/licenses/MIT">
+      <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" />
     </a>
     <a href="https://laravel.com">
-      <img src="https://shields.io" alt="Laravel" />
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white" alt="Laravel" />
     </a>
     <a href="https://vitejs.dev">
-      <img src="https://shields.io" alt="Vite" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" alt="Vite" />
     </a>
-    <img src="https://shields.io" alt="Status" />
+    <img src="https://img.shields.io/badge/Status-Active-success" alt="Status" />
   </p>
 
   <p>
@@ -76,63 +76,65 @@ Pastikan perangkat Anda telah terinstal:
    cd y2k-chrome-photobooth
    ```
 
-2. **Instal dependensi PHP dan JavaScript**
+2. **Instal dependensi PHP & JavaScript**
    ```bash
    composer install
    npm install
    ```
 
-3. **Konfigurasi Environment**
+3. **Konfigurasi file environment**
+   Salin file `.env.example` menjadi `.env`, lalu sesuaikan pengaturan database Anda:
    ```bash
    cp .env.example .env
    php artisan key:generate
    ```
 
-4. **Migrasi Database**
-   Sesuaikan koneksi database pada file `.env`, lalu jalankan perintah:
+4. **Jalankan migrasi database**
    ```bash
    php artisan migrate
    ```
 
-5. **Jalankan Server Pengembangan**
-   Buka dua terminal terpisah untuk menjalankan Vite dan server Laravel:
+5. **Jalankan server pengembangan lokal**
+   Buka dua terminal terpisah untuk menjalankan backend Laravel dan aset frontend Vite:
    ```bash
-   # Terminal 1
-   npm run dev
-
-   # Terminal 2
+   # Terminal 1: Jalankan server Laravel
    php artisan serve
    ```
+   ```bash
+   # Terminal 2: Jalankan Vite bundler
+   npm run dev
+   ```
 
-6. **Akses Aplikasi**
-   Buka `http://localhost:8000` di browser dan berikan izin akses kamera.
+6. **Akses aplikasi**
+   Buka browser dan kunjungi `http://127.0.0.1:8000`. Pastikan Anda memberikan izin akses kamera (*Camera Permission*) saat diminta oleh browser.
 
 ---
 
-## Struktur Dokumentasi
+## Cara Penggunaan
 
-Repositori ini menyertakan dokumentasi teknis dan desain pada direktori utama:
-* `PRD.md` — *Product Requirements Document*
-* `DESIGN.md` — Panduan desain dan sistem UI/UX
-* `TECH_STACK.md` — Detail arsitektur dan teknologi
-* `TASKS.md` — Daftar tugas dan progres pengembangan
+1. **Izinkan Akses Kamera** — Klik *Allow* saat browser meminta izin menggunakan webcam.
+2. **Pilih Gaya & Filter** — Tentukan layout *photo strip* (misal: 3 atau 4 frame), efek filter Y2K, dan durasi *timer*.
+3. **Mulai Berpose** — Tekan tombol **Capture** dan bersiaplah sebelum hitungan mundur berakhir.
+4. **Kustomisasi & Unduh** — Tambahkan stiker atau teks retro setelah semua foto terambil, lalu klik **Download** untuk menyimpan hasilnya ke perangkat.
 
 ---
 
 ## Kontribusi
 
-Kontribusi sangat diterima untuk pengembangan fitur maupun penambahan aset bingkai baru:
+Kontribusi sangat terbuka untuk pengembangan fitur baru maupun perbaikan *bug*!
 
 1. *Fork* repositori ini.
-2. Buat *branch* fitur baru (`git checkout -b feature/NamaFitur`).
-3. *Commit* perubahan Anda (`git commit -m 'Menambahkan fitur baru'`).
-4. *Push* ke *branch* tersebut (`git push origin feature/NamaFitur`).
-5. Buka **Pull Request**.
+2. Buat *branch* fitur baru (`git checkout -b fitur/NamaFitur`).
+3. *Commit* perubahan Anda (`git commit -m 'Menambahkan fitur X'`).
+4. *Push* ke *branch* tersebut (`git push origin fitur/NamaFitur`).
+5. Buat *Pull Request* baru.
 
 ---
 
 ## Lisensi
 
-Proyek ini dilisensikan di bawah **Lisensi MIT**. Lihat file [LICENSE](LICENSE) untuk detail selengkapnya.
+Proyek ini didistribusikan di bawah lisensi **MIT**. Lihat file `LICENSE` atau kunjungi halaman [MIT License](https://opensource.org/licenses/MIT) untuk informasi lebih lanjut.
 
-*Banner image via [Unsplash](https://unsplash.com) (Free to use under the Unsplash License).*
+   ```bash
+   git clone [https://github.com](https://github.com)
+   cd y2k-chrome-photobooth
