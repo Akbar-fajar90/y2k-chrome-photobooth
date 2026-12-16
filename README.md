@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&h=400&q=80" alt="Y2K Chrome Banner" width="100%" style="border-radius: 10px;" />
+  <img src="https://i.ibb.co.com/rGjcMyfd/Screenshot-2026-12-16-132110.png" alt="Y2K Chrome Banner" width="100%" style="border-radius: 10px;" />
 
   <br /><br />
 
