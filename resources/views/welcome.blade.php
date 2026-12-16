@@ -14,8 +14,7 @@
             </div>
 
             <h1 class="font-display text-4xl md:text-6xl lg:text-7xl mb-6 leading-tight text-text-primary uppercase tracking-tighter">
-                FULL-STACK <span class="text-chrome-300 italic">WEB DEVELOPER</span> & <br class="hidden md:block">
-                DIGITAL <span class="text-cyber-blue metallic-specular">CRAFTSMAN</span>
+                FULL-STACK <span class="text-chrome-300 italic">WEB DEVELOPER</span>
             </h1>
 
             <p class="font-sans text-text-muted text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
@@ -57,19 +56,21 @@
                     <div class="metallic-content p-6 h-full flex flex-col justify-between bg-obsidian-900/80 backdrop-blur-md">
                         <div>
                             <div class="w-full aspect-square rounded-lg mb-6 relative overflow-hidden border border-chrome-300/20 bg-gradient-to-tr from-obsidian-900 via-gunmetal-500/30 to-chrome-100/10 flex items-center justify-center group">
-                                <div class="text-center">
-                                    <div class="font-display text-6xl text-cyber-blue metallic-specular tracking-widest group-hover:scale-110 transition-transform duration-500">AFR</div>
-                                    <span class="font-mono text-[10px] text-text-muted uppercase tracking-widest mt-2 block">Akbar Fajar Riyadi</span>
-                                </div>
+                                <img 
+                                    src="https://i.ibb.co.com/vxH2hrVw/akbar.jpg"
+                                    alt="Akbar Fajar Riyadi" 
+                                    class="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-500"
+                                >
+
                                 <div class="absolute inset-0 bg-cyber-blue/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
                             </div>
 
-                            <h3 class="font-display text-lg uppercase text-text-primary tracking-tight">Akbar Fajar Riyadi</h3>
-                            <p class="font-mono text-xs text-cyber-blue mb-4">Full-Stack Engineer &amp; UI Crafter</p>
-                            <p class="text-xs text-text-muted leading-relaxed font-sans">
-                                Menggabungkan ketelitian arsitektur backend Laravel dengan eksplorasi frontend bernuansa estetika masa depan Y2K Metallic.
-                            </p>
-                        </div>
+                        <h3 class="font-display text-lg uppercase text-text-primary tracking-tight">Akbar Fajar Riyadi</h3>
+                        <p class="font-mono text-xs text-cyber-blue mb-4">Full-Stack Engineer (MUNGKENN)</p>
+                        <p class="text-xs text-text-muted leading-relaxed font-sans">
+                            Menggabungkan ketelitian arsitektur backend Laravel dengan eksplorasi frontend bernuansa estetika masa depan Y2K Metallic.
+                        </p>
+
 
                         <div class="mt-6 pt-4 border-t border-gunmetal-500/20 flex justify-between font-mono text-[10px] text-text-muted">
                             <span>LOCATION: ID // REMOTE</span>
