@@ -1,0 +1,23 @@
+========================================================================
+CHANGELOG — Y2K Metallic Portfolio & Temporary Photobooth Web App
+========================================================================
+
+[2026-12-10] — Release v1.0.0-MVP
+------------------------------------------------------------------------
+1. Camera Access Fixes:
+   - Added robust error handling in `photobooth-canvas.js` for camera permission errors (NotAllowedError, NotFoundError, NotReadableError).
+   - Added automatic fallback from ideal video constraints (`1280x720`) to basic video stream (`video: true`) for broader device compatibility.
+   - Enhanced user feedback banners for browser permission troubleshooting.
+
+2. Interactive 3D Y2K Background:
+   - Created `y2k-background.js` implementing mouse-responsive perspective grid plane and floating metallic chrome stars using GPU-accelerated `requestAnimationFrame` and `transform: translate3d`.
+   - Included respect for `prefers-reduced-motion: reduce` accessibility guidelines.
+
+3. Biography (About) Section:
+   - Added System Biography section right before the project archive section (`#about`).
+   - Features chrome profile card, interactive wireframe badge, philosophy breakdown, and core tech stack badge matrix with Y2K metallic styling.
+
+4. Core Architecture:
+   - Laravel 13, Livewire v4, Tailwind CSS v4, MySQL 8.0, and temporary 24-hour strip auto-deletion scheduler fully configured and verified.
+========================================================================
+

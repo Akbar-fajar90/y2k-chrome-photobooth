@@ -1,0 +1,53 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@import 'metallic.css';
+
+@font-face {
+    font-family: 'Michroma';
+    src: url('https://fonts.gstatic.com/s/michroma/v23/Acl3SKmjjn-KC05t0v6Luw.woff2') format('woff2');
+    font-weight: 400 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('https://fonts.gstatic.com/s/inter/v18/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9h.woff2') format('woff2');
+    font-weight: 300 500 600 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('https://fonts.gstatic.com/s/jetbrainsmono/v32/BngUXUXZYRVJP8NvvwPWHF.woff2') format('woff2');
+    font-weight: 400 500 600 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    --color-chrome-100: #F2F3F5;
+    --color-chrome-300: #C7CCD4;
+    --color-gunmetal-500: #5A6472;
+    --color-obsidian-800: #15161A;
+    --color-obsidian-900: #0A0A0C;
+    --color-cyber-blue: #5EE1FF;
+    --color-cyber-violet: #B98BFF;
+    --color-cyber-lime: #C6FF6B;
+    --color-text-primary: #F5F6F8;
+    --color-text-muted: #9AA1AC;
+
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --font-display: 'Michroma', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Consolas, 'Liberation Mono', monospace;
+
+    --font-size-base: 1rem;
+    --font-size-h1: 3.5rem;
+    --font-size-h2: 2.25rem;
+    --font-size-h3: 1.5rem;
+    --font-size-body: 1rem;
+    --font-size-caption: 0.8125rem;
+}

@@ -1,0 +1,191 @@
+/* Metallic CSS — Bevel, Specular Highlight, Glass Chrome, Reduced Motion */
+
+/* Specular highlight on card hover (specular-shift effect) */
+.metallic-card {
+    position: relative;
+    background: linear-gradient(135deg, var(--color-glass-chrome, rgba(124, 145, 166, 0.1)) 0%, rgba(21, 22, 26, 0.6) 100%);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 12px;
+}
+
+.metallic-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 50%;
+    background: radial-gradient(ellipse at center top, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0) 65%);
+    pointer-events: none;
+}
+
+/* Bevel border effect */
+.metallic-bevel {
+    position: relative;
+    background-color: var(--color-manifold-dark, var(--color-gunmetal-500));
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.metallic-bevel::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(180deg,
+        var(--color-chrome-100) 0%,
+        var(--color-glass-chrome-soft, rgba(124, 145, 166, 0.4)) 45%,
+        var(--color-gunmetal-500) 50%,
+        var(--color-glass-chrome-soft, rgba(124, 145, 166, 0.4)) 55%,
+        var(--color-chrome-100) 100%
+    );
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+    opacity: 0.8;
+}
+
+/* Inner content padding to prevent clipping by bevel */
+.metallic-content {
+    position: relative;
+    z-index: 1;
+    border-radius: inherit;
+}
+
+/* Specular highlight (static, follows design) */
+.metallic-specular {
+    position: relative;
+}
+
+.metallic-specular::before {
+    content: '';
+    position: absolute;
+    top: 15%;
+    right: 15%;
+    width: 25%;
+    height: 15%;
+    background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.25) 0%, rgba(255, 255, 255, 0) 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+/* Metallic pill badge */
+.metallic-pill {
+    background: linear-gradient(180deg, var(--color-chrome-100) 0%, var(--color-chrome-300) 100%);
+    color: var(--color-obsidian-900);
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.metallic-pill-accent-blue {
+    background: var(--color-cyber-blue);
+    color: var(--color-obsidian-900);
+    box-shadow: 0 0 15px rgba(94, 225, 255, 0.3), 0 0 30px rgba(94, 225, 255, 0.1), 0 1px 2px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+/* Metallic panel (gradient background) */
+.metallic-panel {
+    background: linear-gradient(135deg, var(--color-gunmetal-500) 0%, var(--color-obsidian-800) 100%);
+    border-radius: 12px;
+}
+
+/* Glass chrome overlay (sticky nav, modals) */
+.glass-chrome {
+    background: rgba(21, 22, 26, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(124, 145, 166, 0.15);
+}
+
+.glass-chrome-nav {
+    background: rgba(21, 22, 26, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(124, 145, 166, 0.15);
+}
+
+.y2k-shadow {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -2px rgba(0, 0, 0, 0.4), 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+}
+
+.y2k-shadow-hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -2px rgba(0, 0, 0, 0.4), 4px 12px 16px -4px rgba(0, 0, 0, 0.3), 2px 6px 8px -2px rgba(0, 0, 0, 0.35);
+}
+
+.btn-metallic {
+    background: linear-gradient(180deg, var(--color-chrome-100) 0%, var(--color-chrome-300) 100%);
+    color: var(--color-obsidian-900);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 24px;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    border: 1px solid rgba(124, 145, 166, 0.3);
+}
+
+.btn-metallic:hover {
+    background: linear-gradient(180deg, var(--color-chrome-300) 0%, var(--color-chrome-100) 100%);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4), 0 0 20px rgba(94, 225, 255, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+    border-color: var(--color-cyber-blue);
+}
+
+.btn-metallic:focus-visible, .btn-metallic:focus {
+    outline: 2px solid var(--color-cyber-blue);
+    outline-offset: 2px;
+}
+
+.btn-metallic:active {
+    transform: translateY(1px);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.btn-metallic-accent {
+    background: var(--color-cyber-blue);
+    color: var(--color-obsidian-900);
+    box-shadow: 0 0 20px rgba(94, 225, 255, 0.3), 0 2px 4px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.btn-metallic-accent:hover {
+    background: #4dd6ff;
+    box-shadow: 0 0 25px rgba(94, 225, 255, 0.4), 0 0 40px rgba(94, 225, 255, 0.2), 0 4px 8px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.status-available {
+    color: var(--color-cyber-lime);
+    box-shadow: 0 0 10px rgba(198, 255, 107, 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+    .y2k-shadow-hover, .metallic-card::before {
+        box-shadow: none;
+    }
+    .metallic-card::before {
+        opacity: 0.15;
+    }
+}
+
+@media (max-width: 767px) {
+    .y2k-shadow-hover {
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -2px rgba(0, 0, 0, 0.4), 0 6px 8px -2px rgba(0, 0, 0, 0.3);
+    }
+    .btn-metallic {
+        padding: 8px 16px;
+        font-size: 0.875rem;
+    }
+}
+
