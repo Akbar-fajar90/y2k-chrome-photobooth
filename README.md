@@ -1,84 +1,95 @@
 <div align="center">
 
-  # 💿✨ Y2K Chrome Photobooth ✨💿
-  
-  **Abadikan momen terbaikmu dengan sentuhan nostalgia awal tahun 2000-an, efek krom futuristik, dan filter retro langsung dari browser!**
+  <img src="https://unsplash.com" alt="Y2K Chrome Banner" width="100%" style="border-radius: 10px;" />
 
-  [![License: MIT](https://shields.io)](https://opensource.org)
-  [![Laravel](https://shields.io)](https://laravel.com)
-  [![Vite](https://shields.io)](https://vitejs.dev)
-  [![Status](https://shields.io)]()
+  <br /><br />
 
-  [Lihat Demo](#) • [Laporkan Bug](https://github.com) • [Ajukan Fitur](https://github.com)
+  # Y2K Chrome Photobooth
+
+  **Abadikan momen terbaikmu dengan sentuhan nostalgia awal tahun 2000-an, efek krom futuristik, dan filter retro langsung dari browser.**
+
+  <p>
+    <a href="https://opensource.org">
+      <img src="https://shields.io" alt="License: MIT" />
+    </a>
+    <a href="https://laravel.com">
+      <img src="https://shields.io" alt="Laravel" />
+    </a>
+    <a href="https://vitejs.dev">
+      <img src="https://shields.io" alt="Vite" />
+    </a>
+    <img src="https://shields.io" alt="Status" />
+  </p>
+
+  <p>
+    <a href="#cara-instalasi--menjalankan-lokal">Instalasi</a> •
+    <a href="https://github.com">Laporkan Bug</a> •
+    <a href="https://github.com">Ajukan Fitur</a>
+  </p>
 
 </div>
 
 ---
 
-## 🌟 Tentang Proyek
+## Tentang Proyek
 
-**Y2K Chrome Photobooth** adalah aplikasi web *photobooth* interaktif yang membawa kembali estetika ikonik era Y2K (*Year 2000*)—lengkap dengan elemen *liquid chrome*, antarmuka retro-futuristik, dan nuansa kamera digital klasik. Dibangun di atas kerangka kerja **Laravel** yang tangguh dan **Vite** untuk pengalaman pengguna yang cepat dan mulus.
+**Y2K Chrome Photobooth** adalah aplikasi web *photobooth* interaktif yang menghadirkan kembali estetika era awal 2000-an—lengkap dengan elemen *liquid chrome*, antarmuka retro-futuristik, dan nuansa kamera digital klasik. Aplikasi ini dibangun di atas kerangka kerja **Laravel** dan **Vite** untuk memastikan performa yang ringan dan responsif di browser.
 
-> *"Bringing back the 2000s digital camera magic, one snapshot at a time."* 📸
-
----
-
-## ✨ Fitur Utama
-
-* 🎥 **Live Webcam Capture** – Ambil foto secara langsung menggunakan kamera perangkatmu dengan hitung mundur (*timer*) ala *photobooth* klasik.
-* 🪩 **Y2K & Chrome Aesthetics** – Antarmuka bergaya *cyber-Y2K* dengan aksen metalik, *glossy*, dan *retro-futuristic*.
-* 🖼️ **Photo Strip & Custom Frames** – Susun hasil jepretan menjadi *photo strip* ikonik dengan berbagai pilihan bingkai (*frame*) dan stiker khas tahun 2000-an.
-* 🎨 **Retro Camera Filters** – Tambahkan efek *grain*, *flash* kamera digital lawas, hingga nuansa warna *lo-fi*.
-* 💾 **Instant Download & Share** – Unduh hasil foto berkualitas tinggi dalam sekali klik dan bagikan ke media sosial.
-
-*(Catatan: Sesuaikan daftar fitur di atas dengan fitur spesifik yang sudah diimplementasikan pada kode Anda).*
+> *"Bringing back the 2000s digital camera magic, one snapshot at a time."*
 
 ---
 
-## 🛠️ Teknologi yang Digunakan
+## Fitur Utama
 
-Berdasarkan struktur repositori, proyek ini dibangun menggunakan:
-
-* **Backend:** [Laravel](https://laravel.com) (PHP)
-* **Frontend & Build Tool:** [Vite](https://vitejs.dev), JavaScript, HTML5 / CSS3
-* **Database:** MySQL / SQLite (sesuai konfigurasi `.env`)
-* **Testing:** PHPUnit
+* **Live Webcam Capture** — Mengambil foto secara langsung melalui kamera perangkat dengan hitung mundur (*timer*) ala *photobooth* klasik.
+* **Y2K & Chrome Aesthetics** — Antarmuka bergaya *cyber-Y2K* dengan aksen metalik, *glossy*, dan *retro-futuristic*.
+* **Photo Strip & Custom Frames** — Menyusun hasil jepretan menjadi *photo strip* dengan pilihan bingkai (*frame*) dan stiker khas tahun 2000-an.
+* **Retro Camera Filters** — Efek *grain*, simulasi *flash* kamera digital lawas, serta pengaturan warna *lo-fi*.
+* **Instant Download** — Mengunduh hasil foto beresolusi tinggi dalam sekali klik.
 
 ---
 
-## 🚀 Cara Instalasi & Menjalankan Lokal
+## Teknologi yang Digunakan
 
-Ikuti langkah-langkah berikut untuk menjalankan proyek ini di komputer lokal Anda:
+| Kategori | Teknologi |
+| :--- | :--- |
+| **Backend** | Laravel (PHP) |
+| **Frontend & Bundler** | Vite, JavaScript, HTML5, CSS3 |
+| **Database** | MySQL / SQLite |
+| **Testing** | PHPUnit |
+
+---
+
+## Cara Instalasi & Menjalankan Lokal
 
 ### Prasyarat
-Pastikan Anda sudah menginstal:
+Pastikan perangkat Anda telah terinstal:
 * PHP >= 8.1 & Composer
 * Node.js & NPM
 * Database (MySQL / PostgreSQL / SQLite)
 
-### Langkah-langkah
+### Langkah Instalasi
 
-1. **Clone repositori ini**
+1. **Clone repositori**
    ```bash
    git clone https://github.com
    cd y2k-chrome-photobooth
    ```
 
-2. **Instal dependensi PHP & JavaScript**
+2. **Instal dependensi PHP dan JavaScript**
    ```bash
    composer install
    npm install
    ```
 
 3. **Konfigurasi Environment**
-   Salin file `.env.example` menjadi `.env` dan buat *application key*:
    ```bash
    cp .env.example .env
    php artisan key:generate
    ```
 
-4. **Konfigurasi Database & Migrasi**
-   Sesuaikan pengaturan database di dalam file `.env`, lalu jalankan migrasi:
+4. **Migrasi Database**
+   Sesuaikan koneksi database pada file `.env`, lalu jalankan perintah:
    ```bash
    php artisan migrate
    ```
@@ -93,39 +104,35 @@ Pastikan Anda sudah menginstal:
    php artisan serve
    ```
 
-6. **Buka di Browser**
-   Akses aplikasi melalui `http://localhost:8000` dan izinkan akses kamera pada browser Anda.
+6. **Akses Aplikasi**
+   Buka `http://localhost:8000` di browser dan berikan izin akses kamera.
 
 ---
 
-## 📂 Struktur Dokumentasi Proyek
+## Struktur Dokumentasi
 
-Repositori ini juga dilengkapi dengan dokumen perencanaan dan desain internal:
-* `PRD.md` – *Product Requirements Document*
-* `DESIGN.md` – Panduan desain & estetika UI/UX
-* `TECH_STACK.md` – Detail arsitektur dan teknologi
-* `TASKS.md` – Daftar tugas dan progres pengembangan
-
----
-
-## 🤝 Kontribusi
-
-Kontribusi selalu terbuka! Jika Anda memiliki ide fitur baru, perbaikan *bug*, atau tambahan aset stiker/bingkai Y2K:
-
-1. *Fork* repositori ini
-2. Buat *branch* fitur baru (`git checkout -b feature/FiturKeren`)
-3. *Commit* perubahan Anda (`git commit -m 'Menambahkan fitur keren'`)
-4. *Push* ke *branch* tersebut (`git push origin feature/FiturKeren`)
-5. Buat **Pull Request**
+Repositori ini menyertakan dokumentasi teknis dan desain pada direktori utama:
+* `PRD.md` — *Product Requirements Document*
+* `DESIGN.md` — Panduan desain dan sistem UI/UX
+* `TECH_STACK.md` — Detail arsitektur dan teknologi
+* `TASKS.md` — Daftar tugas dan progres pengembangan
 
 ---
 
-## 📄 Lisensi
+## Kontribusi
 
-Didistribusikan di bawah **Lisensi MIT**. Lihat file `LICENSE` untuk informasi lebih lanjut.
+Kontribusi sangat diterima untuk pengembangan fitur maupun penambahan aset bingkai baru:
+
+1. *Fork* repositori ini.
+2. Buat *branch* fitur baru (`git checkout -b feature/NamaFitur`).
+3. *Commit* perubahan Anda (`git commit -m 'Menambahkan fitur baru'`).
+4. *Push* ke *branch* tersebut (`git push origin feature/NamaFitur`).
+5. Buka **Pull Request**.
 
 ---
 
-<div align="center">
-  Dibuat dengan 💖 dan estetika krom oleh <a href="https://github.com/Akbar-fajar90">Akbar-fajar90</a>
-</div>
+## Lisensi
+
+Proyek ini dilisensikan di bawah **Lisensi MIT**. Lihat file [LICENSE](LICENSE) untuk detail selengkapnya.
+
+*Banner image via [Unsplash](https://unsplash.com) (Free to use under the Unsplash License).*
